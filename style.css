@@ -1,0 +1,33 @@
+/*ABOUT SECTION---*/
+
+.about-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 60px 10px;
+
+
+}
+
+.about-section .text-section {
+    width: 50%;
+    paddding: 0px 15px;
+    height: 100%;
+    border-right: 1px solid #151515;
+}
+
+
+.about-section .stat-section {
+    width: 50%;
+    paddding: 0px 15px;
+    height: 100%;
+    border-right: 1px solid #151515;
+}
+
+
+@media (max-width:500px) .about-section {
+    width: 100%;
+    border-right: none;
+    border- paddding: 0px 15px;
+}
